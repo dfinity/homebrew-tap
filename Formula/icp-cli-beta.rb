@@ -7,11 +7,11 @@ class IcpCliBeta < Formula
   depends_on "openssl@3"
   depends_on "zlib"
 
-  ver = "1.9.0"
+  ver = "1.10.0"
   on_macos do
     on_arm do
       url "https://github.com/dfinity/icp-cli/releases/download/v#{ver}/icp-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "069ef4464341881ab0ddca1bbd5570a9b7a2c81db001a5ae0b6e563803978029"
+      sha256 "5f44499fd5054788c34070e30b1f91397cd34241e153eefd862e16bf410f8d1c"
     end
   end
 
@@ -19,11 +19,11 @@ class IcpCliBeta < Formula
     depends_on "dbus"
     on_arm do
       url "https://github.com/dfinity/icp-cli/releases/download/v#{ver}/icp-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "38a8a3ab37f1f1abe1f15d3211caf9cab32e77c7eadaccedaf29c6c4d810f5a6"
+      sha256 "dc55068385631981e4c6cd8c6d19245dd5e467c7f80430ee65e15079a9dc756a"
     end
     on_intel do
       url "https://github.com/dfinity/icp-cli/releases/download/v#{ver}/icp-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "d96a2091de6739480ea7f82f10b22b79898d9fe8a682bdedca7e1eeebf969e2e"
+      sha256 "78f0f9250c4933d3715ee5d4b1e01059546aab1a9accd33115408b0d76b44a2c"
     end
   end
 
